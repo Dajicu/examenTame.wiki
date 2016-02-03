@@ -1,0 +1,3 @@
+Un formulario es un cuestionario que debe rellenar el usuario, ya sea para registrarse en una web, para enviar un correo de contacto o para acceder a cierta información. Dependiendo del formulario, habrán más o menos campos a rellenar (nombre, apellidos, direcciones de correo, edad, teléfono, etc).
+
+Una plantilla web es una base para empezar a hacer una página web de forma rápida, ya que la mayor parte del código ya está escrito y nosotros solo tendremos que modificar, añadir o eliminar las partes que creamos conveniente.
